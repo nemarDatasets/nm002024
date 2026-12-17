@@ -1,0 +1,57 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Twu, Wei": {},
+    "Twu, et al.": {}
+  },
+  "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002024",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002024",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "sizes": [
+    "35.11 MB (12 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "A single-subject motor imagery EEG dataset recorded across five sessions with a 32-channel dry-electrode cap. Data were acquired with a TI ADS1299 amplifier at 250 Hz and total approximately 0.32 hours of recording. The dataset is a BIDS conversion of the Hugging Face dataset Twu31/cap32-mi-eeg, with original FIF recordings converted to BrainVision format. The source README credits the data to Wei Twu and colleagues; the co-authors are not named in the source materials.",
+  "methods_description": "32-channel dry-electrode EEG recorded with a TI ADS1299 amplifier at 250 Hz during motor imagery, across 5 sessions from one subject. Original FIF files were converted to BrainVision format in BIDS with signal data preserved; acquisition times were set to n/a.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "motor imagery"
+    },
+    {
+      "term": "dry electrodes"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
+  "source_hash": "0a162f014f64ab7d9e5aa05f52d0cde16f588ebeb02c5fe04bb0dbabfda6e21c"
+}
