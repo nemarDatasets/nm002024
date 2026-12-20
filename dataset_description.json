@@ -3,8 +3,7 @@
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
   "Authors": [
-    "Twu, Wei",
-    "Twu, et al."
+    "Twu"
   ],
   "GeneratedBy": [
     {
@@ -20,9 +19,12 @@
       "Version": "main"
     }
   ],
+  "EthicsApprovals": [
+    "Recordings are from a single consenting adult subject (the author), released deliberately. No clinical or identifying information is included."
+  ],
   "ReferencesAndLinks": [
     "https://huggingface.co/datasets/Twu31/cap32-mi-eeg",
     "https://github.com/twu3202/EEG_MI"
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }

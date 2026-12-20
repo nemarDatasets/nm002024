@@ -1,2 +1,2 @@
-1.0.0 2026-12-17
-  - Initial BIDS conversion from hf:twu31/cap32-mi-eeg (5 recordings, 0.3186h).
+1.0.1	2026-12-20
+  - Gate v3.0 curation: verified provenance, author-subject consent statement, and complete recording inventory.
