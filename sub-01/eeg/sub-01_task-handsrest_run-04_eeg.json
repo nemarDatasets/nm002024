@@ -1,0 +1,20 @@
+{
+  "TaskName": "handsrest",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 170.076,
+  "RecordingType": "continuous",
+  "EEGReference": "on-board floating reference",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Cued motor imagery of both hands versus rest. Only the 19 of 50 logged trials that carry signal are marked.",
+  "ManufacturersModelName": "Custom TI ADS1299-based 32-channel dry-electrode system"
+}

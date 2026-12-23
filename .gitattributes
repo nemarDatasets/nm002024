@@ -1,0 +1,4 @@
+derivatives/neuralreport/** annex.largefiles=nothing
+*.vhdr annex.largefiles=nothing
+*.vmrk annex.largefiles=nothing
+*.html annex.largefiles=nothing

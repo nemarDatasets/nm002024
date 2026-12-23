@@ -1,2 +1,7 @@
+1.0.2	2026-12-23
+	- Renamed task labels to match the upstream sessions (run 04 is hands imagery vs rest, not rest).
+	- Corrected Manufacturer, reference and bad-channel status; documented upstream limitations.
+	- Moved the consent statement from EthicsApprovals to the README and pinned the source revision.
+
 1.0.1	2026-12-20
   - Gate v3.0 curation: verified provenance, author-subject consent statement, and complete recording inventory.

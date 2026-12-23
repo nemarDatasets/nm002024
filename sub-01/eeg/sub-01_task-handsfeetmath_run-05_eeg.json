@@ -1,0 +1,20 @@
+{
+  "TaskName": "handsfeetmath",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 675.1,
+  "RecordingType": "continuous",
+  "EEGReference": "on-board floating reference",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Cued motor imagery of both hands or both feet, or serial subtraction by 7.",
+  "ManufacturersModelName": "Custom TI ADS1299-based 32-channel dry-electrode system"
+}

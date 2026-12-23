@@ -1,0 +1,20 @@
+{
+  "TaskName": "unlabelled",
+  "Manufacturer": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SamplingFrequency": 250.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 31.024,
+  "RecordingType": "continuous",
+  "EEGReference": "on-board floating reference",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system",
+  "EEGChannelCount": 32,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "TaskDescription": "Recording for which the upstream data card gives no paradigm, trials or markers.",
+  "ManufacturersModelName": "Custom TI ADS1299-based 32-channel dry-electrode system"
+}

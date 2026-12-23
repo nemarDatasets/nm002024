@@ -1,6 +1,6 @@
 filename	acq_time
-eeg/sub-01_task-motorimagery_run-01_eeg.vhdr	n/a
-eeg/sub-01_task-motorimagery_run-02_eeg.vhdr	n/a
+eeg/sub-01_task-unlabelled_run-01_eeg.vhdr	n/a
+eeg/sub-01_task-unlabelled_run-02_eeg.vhdr	n/a
 eeg/sub-01_task-motorimagery_run-03_eeg.vhdr	n/a
-eeg/sub-01_task-multitask_run-05_eeg.vhdr	n/a
-eeg/sub-01_task-rest_run-04_eeg.vhdr	n/a
+eeg/sub-01_task-handsfeetmath_run-05_eeg.vhdr	n/a
+eeg/sub-01_task-handsrest_run-04_eeg.vhdr	n/a

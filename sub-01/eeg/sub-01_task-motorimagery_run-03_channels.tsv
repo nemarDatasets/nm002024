@@ -5,7 +5,7 @@ AF3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 AF4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 F3	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 F4	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
-F7	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
+F7	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	bad	flagged bad in the upstream data card
 F8	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 FC1	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
 FC2	EEG	µV	0.0	125.0	ElectroEncephaloGram	250.0	good	n/a
