@@ -36,7 +36,7 @@ Electrode coordinates are standard 10-20 template positions, not digitised. The 
 
 ## Ethics
 
-The upstream data card states: "Recordings are from a single consenting adult subject (the author), released deliberately. No clinical or identifying information is included." No ethics committee approval is stated, so `EthicsApprovals` is omitted.
+The upstream data card states: "Recordings are from a single consenting adult subject (the author), released deliberately. No clinical or identifying information is included."
 
 ## Participants
 
