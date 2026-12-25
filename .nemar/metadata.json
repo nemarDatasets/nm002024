@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap (TI ADS1299 amplifier) at 250 Hz. It comprises five continuous BrainVision recordings totaling about 19 minutes, covering left/right hand imagery, hands versus rest, and hands/feet imagery with mental arithmetic. The data were converted to BIDS from a Hugging Face release, with documented limitations including bad channels, frame loss and interpolated samples.",
-  "methods_description": "EEG was recorded from one adult participant with no prior motor imagery training, using a 32-channel dry-electrode cap with a TI ADS1299 amplifier at 250 Hz. Runs 03-05 contain events marking the onset of 4 s imagery periods, with task codes for rest, left, right, feet, hands and math. Electrode positions are standard 10-20 template coordinates, and sample values were converted unchanged to BrainVision format.",
+  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap (TI ADS1299 amplifier) at 250 Hz. It contains five continuous BrainVision recordings totaling about 19 minutes, including left/right hand imagery, hands versus rest, and hands/feet imagery with a mental arithmetic condition. The data are a BIDS conversion of a Hugging Face release, with documented upstream limitations such as bad channels, frame loss and interpolated samples.",
+  "methods_description": "Continuous EEG was acquired with a 32-channel dry-electrode cap (TI ADS1299) at 250 Hz from one adult participant with no prior motor imagery training. Runs 03-05 contain events marking the onset of 4 s imagery periods. Task codes cover rest, left, right, feet, hands and math. Electrode positions are standard 10-20 template coordinates, not digitised. Sample values were converted to BrainVision format without filtering or re-referencing.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,14 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "BrainVision"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Imagination",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -55,5 +62,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "355edce054a7c9203bd3fd7a4b071269ccfe7013562979bab790d8dbba1781cf"
+  "source_hash": "4ca5e505c307098dda4b41f61182c93f2dced8dab83bbcc00cb8152a081792f7"
 }
