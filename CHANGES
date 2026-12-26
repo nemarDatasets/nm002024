@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+	- Documented trial phases and condition counts in the README and clarified task onset and cued rest in the event dictionaries.
+	- Refreshed NeuralReport for all five recordings.
+
 1.0.6	2026-12-26
 	- Documented all three interpolation intervals in run 04 and added counts for each four-second task period to the events table and its data dictionary.
 	- Refreshed NeuralReport quality control for all five runs.

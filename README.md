@@ -8,7 +8,7 @@ Twu (2026), [cap32 — 32-channel dry-electrode motor imagery EEG](https://huggi
 
 ## Conversion scope
 
-Each session under `data/mi/` appears once in BrainVision format. The NPZ and FIF representations describe the same five recordings. The conversion retains the original 250 Hz sampling rate and on-board floating reference without additional filtering. The source identifies Texas Instruments as the maker of the ADS1299 amplifier chip. The manufacturer fields refer to that component. The signals are in µV and the acquisition times in `scans.tsv` are `n/a`.
+Each session under `data/mi/` appears once in BrainVision format. The NPZ and FIF representations describe the same five recordings. The conversion retains the original 250 Hz sampling rate and on-board floating reference without additional filtering. The dataset card identifies the amplifier chip as the Texas Instruments ADS1299. The manufacturer fields refer to that component. The signals are in µV and the acquisition times in `scans.tsv` are `n/a`.
 
 The five off-head calibrator recordings are excluded. Native archives, FIF copies, source logs, software and reports remain upstream. The original NPZ files contain the sample-level interpolation flags, cue onsets and trial end times.
 
@@ -24,7 +24,11 @@ Run numbers follow the order of the sessions in section 5 of the dataset card. E
 | 04 | `handsrest` | Both hands imagery or rest | 170.080 | 19 |
 | 05 | `handsfeetmath` | Both hands imagery, both feet imagery or serial subtraction by seven | 675.104 | 75 |
 
-Runs 03–05 have 124 events in total. Each zero-duration marker indicates the start of a four-second task period. The `sample` column counts from zero in the BIDS tables, while BrainVision marker positions count from one.
+## Trial timing and condition counts
+
+The protocol in section 3 of the dataset card specifies 1.5 seconds of fixation, a 1.5-second cue, a four-second task period and two seconds of rest. For movement cues the participant imagined the sensation of moving. The nine rest markers in run 04 label cued rest trials, distinct from the two-second rest at the end of every trial.
+
+The 124 markers comprise 15 left and 15 right trials in run 03, 10 hands and 9 rest trials in run 04, and 25 each of hands, feet and math in run 05. Each zero-duration marker indicates the start of a four-second task period. The `sample` column counts from zero in the BIDS tables, while BrainVision marker positions count from one.
 
 ## Interpolated samples in run 04
 
@@ -46,7 +50,7 @@ Electrode coordinates are standard 10-20 template positions, not digitised. The 
 
 ## Ethics statement
 
-The author describes consent to share the recordings in section 8 of the dataset card.
+The author was the sole participant and describes consent to share the recordings in section 8 of the dataset card.
 
 > Recordings are from a single consenting adult subject (the author), released deliberately.
 > No clinical or identifying information is included.

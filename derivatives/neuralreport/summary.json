@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T14:52:33+00:00",
+  "generated_at": "2026-12-26T16:56:02+00:00",
   "dataset_id": "nm002024",
   "dataset_title": "cap32 \u2014 32-channel dry-electrode motor imagery EEG",
   "modality": "eeg",
@@ -206,7 +206,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261226T145223Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261226T165553Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -224,36 +224,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "8e4d1b549bc13d61",
+      "cache_root": "6cf657d84a02ff4b",
       "complete": true
     },
-    "generated_at": "2026-12-26T14:52:23+00:00",
-    "invocation_id": "1d902cf19a234913b41fb9818870daf2",
+    "generated_at": "2026-12-26T16:55:53+00:00",
+    "invocation_id": "7286071b49594312a4f5a554a123c745",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00028190016746520996,
-        "overview": 0.000751987099647522,
-        "data_volume": 0.0022059977054595947,
-        "study_overview": 0.639693483710289,
-        "sensor3d": 0.00021953880786895752,
-        "events": 0.012599840760231018,
-        "evoked": 4.455447196960449e-06,
-        "decoding": 3.039836883544922e-06,
-        "drop_grid": 2.6673078536987305e-06,
-        "encoding": 2.8312206268310547e-06,
-        "connectivity": 2.8759241104125977e-06,
-        "config": 0.007840901613235474,
-        "runtime": 0.00020548701286315918
+        "verdict": 0.00021849572658538818,
+        "overview": 0.0005866885185241699,
+        "data_volume": 0.0016877949237823486,
+        "study_overview": 0.31823331117630005,
+        "sensor3d": 0.00025938451290130615,
+        "events": 0.008632734417915344,
+        "evoked": 3.948807716369629e-06,
+        "decoding": 1.8328428268432617e-06,
+        "drop_grid": 2.4437904357910156e-06,
+        "encoding": 2.726912498474121e-06,
+        "connectivity": 2.9802322387695312e-06,
+        "config": 0.00507044792175293,
+        "runtime": 0.00013495981693267822
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": null,
       "mode": "cached",
-      "recorded_at": "2026-12-26T14:52:23+00:00",
+      "recorded_at": "2026-12-26T16:55:53+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -261,18 +261,19 @@
         "cluster": "inline",
         "analysis": "5f387754030153f9cb2b7c9d1006b03382c56036525643bbcb6f3782f405785e"
       },
-      "total_s": 1.0665844082832336,
-      "accounted_s": 0.8593506664037704,
-      "overhead_s": 0.2072337418794632,
+      "total_s": 3.679837256669998,
+      "accounted_s": 3.5571220219135284,
+      "overhead_s": 0.12271523475646973,
       "phases": {
-        "events loading (Study.run)": 0.11108161509037018,
-        "events url map": 0.011821925640106201,
-        "figures build": 0.001792803406715393,
-        "verdict": 0.0006173402070999146,
-        "report + figures": 0.7340369820594788
+        "events loading (Study.run)": 3.154874339699745,
+        "events url map": 0.007707059383392334,
+        "figures build": 0.0012121498584747314,
+        "verdict": 0.0003002732992172241,
+        "report + figures": 0.393028199672699
       },
       "steps": {}
-    }
+    },
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261226T165553Z_validation.single.html"
   },
   "failures": []
 }

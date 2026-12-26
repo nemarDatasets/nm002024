@@ -1,6 +1,6 @@
 {
   "onset": {
-    "Description": "Onset (in seconds) of the event from the beginning of the first datapoint. Negative onsets account for events before the first stored data point.",
+    "Description": "Start of the four-second task period after the cue, measured from the first recorded sample.",
     "Units": "s"
   },
   "duration": {
