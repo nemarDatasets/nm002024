@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap (TI ADS1299 amplifier) at 250 Hz. It contains five continuous BrainVision recordings totaling about 19 minutes, including left/right hand imagery, hands versus rest, and hands/feet imagery with a mental arithmetic condition. The data are a BIDS conversion of a Hugging Face release, with documented upstream limitations such as bad channels, frame loss and interpolated samples.",
-  "methods_description": "Continuous EEG was acquired with a 32-channel dry-electrode cap (TI ADS1299) at 250 Hz from one adult participant with no prior motor imagery training. Runs 03-05 contain events marking the onset of 4 s imagery periods. Task codes cover rest, left, right, feet, hands and math. Electrode positions are standard 10-20 template coordinates, not digitised. Sample values were converted to BrainVision format without filtering or re-referencing.",
+  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap (TI ADS1299) at 250 Hz. It contains five continuous BrainVision recordings (about 19 minutes in total) covering left/right hand imagery, hands versus rest imagery, and hands/feet imagery with mental arithmetic. The data are a BIDS conversion of a Hugging Face dataset, with known upstream limitations such as bad channels, frame loss and interpolated samples.",
+  "methods_description": "Recordings were acquired from one adult participant with no prior motor imagery training, using a 32-channel dry-electrode cap (TI ADS1299) sampled at 250 Hz. Runs 03-05 include events marking the onset of 4 s imagery periods. Sample values were converted to BrainVision format unchanged, with no filtering or re-referencing. Electrode positions are standard 10-20 template coordinates.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,9 +28,9 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "Imagination",
+      "term": "Imagery, Psychotherapy",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
     }
   ],
   "related_identifiers": [
@@ -62,5 +62,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "4ca5e505c307098dda4b41f61182c93f2dced8dab83bbcc00cb8152a081792f7"
+  "source_hash": "4a0d20debce2d3734dc766c6a17993062ac99f51a2252e4446eff8c6db3aa902"
 }
