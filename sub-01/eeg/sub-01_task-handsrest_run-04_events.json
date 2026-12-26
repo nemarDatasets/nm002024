@@ -23,5 +23,8 @@
       "hands": "Both hands imagery",
       "rest": "Rest"
     }
+  },
+  "interpolated_samples": {
+    "Description": "Number of samples flagged as interpolated in the source NPZ gap array during the four seconds starting at task onset (1000 samples, including the onset sample). Zero means no flagged samples in this window."
   }
 }

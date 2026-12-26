@@ -10,7 +10,7 @@ Twu (2026), [cap32 — 32-channel dry-electrode motor imagery EEG](https://huggi
 
 Each session under `data/mi/` appears once in BrainVision format. The NPZ and FIF representations describe the same five recordings. The conversion retains the original 250 Hz sampling rate and on-board floating reference without additional filtering. The source identifies Texas Instruments as the maker of the ADS1299 amplifier chip. The manufacturer fields refer to that component. The signals are in µV and the acquisition times in `scans.tsv` are `n/a`.
 
-The five off-head calibrator recordings are excluded. Native archives, FIF copies, source logs, software and reports remain upstream. Use the original NPZ files for interpolation flags, cue onsets and trial end times.
+The five off-head calibrator recordings are excluded. Native archives, FIF copies, source logs, software and reports remain upstream. The original NPZ files contain the sample-level interpolation flags, cue onsets and trial end times.
 
 ## Recordings
 
@@ -26,11 +26,17 @@ Run numbers follow the order of the sessions in section 5 of the dataset card. E
 
 Runs 03–05 have 124 events in total. Each zero-duration marker indicates the start of a four-second task period. The `sample` column counts from zero in the BIDS tables, while BrainVision marker positions count from one.
 
+## Interpolated samples in run 04
+
+The receiver filled three gaps by linear interpolation. The source NPZ `gap` array marks samples 18800–18828, 33440–33479 and 37640–37654 (zero-based, both endpoints included). These 84 samples are estimates.
+
+The run 04 events table counts flagged samples in the four seconds starting at each task onset. To exclude task periods containing interpolated data, select rows with `interpolated_samples` equal to zero. The ninth and seventeenth task periods contain 29 and 15 flagged samples, respectively. The other 40 fall between task periods. For longer epochs, check the full sample ranges above.
+
 ## Known limitations reported upstream
 
 - Run 01 is under one second long.
 - In run 03, a countdown digit changed during imagery. The author advises against using this run to evaluate motor imagery decoding.
-- The receiver stalled during run 04. Only 19 of 50 logged trials carry signal and only those are marked. The source reports 84 linearly interpolated samples.
+- The receiver stalled during run 04. Only 19 of 50 logged trials carry signal and only those are marked. The source reports 0.308 % frame loss for this run.
 - Run 03 and run 05 recordings have a small frame loss (0.108 % and 0.045 %).
 - F7 is an intermittent open circuit. FC1, O2 and OZ are also bad in run 02.
 - The single participant had no prior motor imagery training.

@@ -1,3 +1,8 @@
+1.0.6	2026-12-26
+	- Documented all three interpolation intervals in run 04 and added counts for each four-second task period to the events table and its data dictionary.
+	- Refreshed NeuralReport quality control for all five runs.
+	- Linked the pinned dataset card for attribution, consent and licensing.
+
 1.0.5	2026-12-26
 	- Identified the source of the author’s consent statement under “Ethics statement”.
 	- Counted all samples in run durations and documented task onsets and condition codes.
