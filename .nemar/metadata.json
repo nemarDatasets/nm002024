@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "This dataset contains five continuous 32-channel dry-electrode EEG recordings from a single participant in a motor imagery study, sampled at 250 Hz with an ADS1299 amplifier. The recordings cover left/right hand imagery, both-hands imagery or rest, and both-feet imagery or serial subtraction tasks, with 124 task events across three labelled runs. Known limitations such as bad channels, frame loss and interpolated samples are documented. A quality-control derivative is included.",
-  "methods_description": "EEG was recorded from 32 dry electrodes using an ADS1299-based amplifier at 250 Hz with an on-board floating reference and no additional filtering. Electrode positions are standard 10-20 template positions. Each task period lasted four seconds and was marked with a zero-duration event. Recordings were converted to BrainVision format in BIDS.",
+  "description": "A single-participant dataset of continuous 32-channel dry-electrode EEG recorded at 250 Hz during motor imagery and related cognitive tasks. It comprises five recordings (about 19 minutes in total) covering left/right hand imagery, both-hands/rest, and hands/feet/serial-subtraction conditions, with 124 task events across three of the runs. The release is converted to BIDS and documents known limitations, including interpolated samples, frame loss and noisy channels.",
+  "methods_description": "EEG was recorded from 32 dry electrodes using an ADS1299-based amplifier at 250 Hz with an on-board floating reference, and no additional filtering was applied. Task periods are marked by zero-duration onset markers, each starting a four-second task period. Electrode positions are standard 10-20 template coordinates and were not digitised. Recordings were converted to BIDS BrainVision format with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,14 +23,12 @@
       "term": "brain-computer interface"
     },
     {
+      "term": "single participant"
+    },
+    {
       "term": "Electroencephalography",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Imagination",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D007092"
     }
   ],
   "related_identifiers": [
@@ -62,5 +60,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "f7dd8b6d016205925a78872167c2124d445a04da4da652c27abcdf43067e2a55"
+  "source_hash": "3fc86cf56e74ea4a46249973bdd70c4dc5159d1efda50a5827b4840c102f4228"
 }
