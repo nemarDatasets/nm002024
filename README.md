@@ -38,9 +38,9 @@ Runs 03–05 have 124 events in total. Each zero-duration marker indicates the s
 
 Electrode coordinates are standard 10-20 template positions, not digitised. The `value` column of the events files holds the upstream task code (rest 1, left 2, right 3, feet 4, hands 6, math 10).
 
-## Ethics
+## Ethics statement
 
-The following consent statement comes from section 8 of the dataset card.
+The author describes consent to share the recordings in section 8 of the dataset card.
 
 > Recordings are from a single consenting adult subject (the author), released deliberately.
 > No clinical or identifying information is included.
