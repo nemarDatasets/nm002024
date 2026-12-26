@@ -34,7 +34,7 @@ Hugging Face dataset https://huggingface.co/datasets/Twu31/cap32-mi-eeg at revis
 
 Electrode coordinates are standard 10-20 template positions, not digitised. The `value` column of the events files holds the upstream task code (rest 1, left 2, right 3, feet 4, hands 6, math 10).
 
-## Ethics
+## Ethics statement
 
 The upstream data card states: "Recordings are from a single consenting adult subject (the author), released deliberately. No clinical or identifying information is included."
 
