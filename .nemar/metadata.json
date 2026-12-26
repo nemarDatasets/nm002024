@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "A single-participant dataset of continuous 32-channel dry-electrode EEG recorded at 250 Hz during motor imagery and related cognitive tasks. It comprises five recordings (about 19 minutes in total) covering left/right hand imagery, both-hands/rest, and hands/feet/serial-subtraction conditions, with 124 task events across three of the runs. The release is converted to BIDS and documents known limitations, including interpolated samples, frame loss and noisy channels.",
-  "methods_description": "EEG was recorded from 32 dry electrodes using an ADS1299-based amplifier at 250 Hz with an on-board floating reference, and no additional filtering was applied. Task periods are marked by zero-duration onset markers, each starting a four-second task period. Electrode positions are standard 10-20 template coordinates and were not digitised. Recordings were converted to BIDS BrainVision format with MNE-BIDS.",
+  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap sampled at 250 Hz. It contains five continuous recordings totalling about 19 minutes, including left/right hand imagery, hands versus rest, and hands/feet/serial-subtraction tasks, with trial onset markers. Known limitations such as interpolated samples, frame loss and bad channels are documented, and a quality-control derivative is included.",
+  "methods_description": "Recordings were acquired with a 32-channel dry-electrode cap using an ADS1299 amplifier, a 250 Hz sampling rate and an on-board floating reference. Each trial comprised 1.5 s fixation, a 1.5 s cue, a 4 s imagery task period and 2 s rest. Electrode positions follow the standard 10-20 template. Data were converted to BIDS in BrainVision format without additional filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -24,11 +24,6 @@
     },
     {
       "term": "single participant"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -60,5 +55,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "3fc86cf56e74ea4a46249973bdd70c4dc5159d1efda50a5827b4840c102f4228"
+  "source_hash": "95fefa2021aca026e1c937a1f90b18ba6d2cbe8598b90b0783e23416a432a32a"
 }
