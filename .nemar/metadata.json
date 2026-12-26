@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap (TI ADS1299) at 250 Hz. It contains five continuous BrainVision recordings (about 19 minutes in total) covering left/right hand imagery, hands versus rest imagery, and hands/feet imagery with mental arithmetic. The data are a BIDS conversion of a Hugging Face dataset, with known upstream limitations such as bad channels, frame loss and interpolated samples.",
-  "methods_description": "Recordings were acquired from one adult participant with no prior motor imagery training, using a 32-channel dry-electrode cap (TI ADS1299) sampled at 250 Hz. Runs 03-05 include events marking the onset of 4 s imagery periods. Sample values were converted to BrainVision format unchanged, with no filtering or re-referencing. Electrode positions are standard 10-20 template coordinates.",
+  "description": "A single-participant dataset of continuous 32-channel dry-electrode EEG recorded at 250 Hz during motor imagery paradigms. It comprises five runs (about 19 minutes in total) covering left/right hand imagery, both hands versus rest, and hands, feet or serial-subtraction tasks, with 124 task-period events across three runs. Known limitations such as bad channels, frame loss and interpolated samples are documented, and a quality-control derivative is included.",
+  "methods_description": "Data were acquired with a 32-channel dry-electrode cap using an ADS1299-based amplifier with an on-board floating reference at 250 Hz and no additional filtering. The author recorded the sessions as a single participant with no prior motor imagery training. Task periods lasted four seconds and were marked with event codes. Electrode positions are standard 10-20 template coordinates and were not digitised. The recordings were converted to BIDS in BrainVision format with MNE-BIDS.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,14 +23,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Imagery, Psychotherapy",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019018"
+      "term": "single participant"
     }
   ],
   "related_identifiers": [
@@ -62,5 +55,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "4a0d20debce2d3734dc766c6a17993062ac99f51a2252e4446eff8c6db3aa902"
+  "source_hash": "c927f43cc3cadd217ae75636b982ef49aeffc32626462093a9c4da74072175ba"
 }
