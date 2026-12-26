@@ -4,11 +4,11 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event in seconds from onset. Must be zero, positive, or 'n/a' if unavailable. A zero value indicates an impulse event. ",
+    "Description": "Zero indicates a point marker at the start of the four-second task period.",
     "Units": "s"
   },
   "sample": {
-    "Description": "The event onset time in number of sampling points.First sample is 0."
+    "Description": "Zero-based sample index of task onset at 250 Hz."
   },
   "value": {
     "Description": "Task code from the upstream files",
@@ -18,6 +18,10 @@
     }
   },
   "trial_type": {
-    "Description": "The type, category, or name of the event."
+    "Description": "Condition at task onset. Movement conditions are kinesthetic imagery.",
+    "Levels": {
+      "left": "Left hand imagery",
+      "right": "Right hand imagery"
+    }
   }
 }

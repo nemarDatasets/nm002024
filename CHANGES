@@ -1,3 +1,7 @@
+1.0.5	2026-12-26
+	- Counted all samples in run durations and documented task onsets and condition codes.
+	- Identified the amplifier chip manufacturer and clarified conversion scope and attribution for source revision 663cd808cd945f7646ad33cf165436b6c847b62e.
+
 1.0.4	2026-12-26
 	- Retitled the README section holding the upstream consent statement to "Ethics statement"; the quoted text is unchanged.
 

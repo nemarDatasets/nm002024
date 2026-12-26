@@ -1,10 +1,10 @@
 {
   "TaskName": "unlabelled",
-  "Manufacturer": "n/a",
+  "Manufacturer": "Texas Instruments (ADS1299 amplifier)",
   "PowerLineFrequency": "n/a",
   "SamplingFrequency": 250.0,
   "SoftwareFilters": "n/a",
-  "RecordingDuration": 0.764,
+  "RecordingDuration": 0.768,
   "RecordingType": "continuous",
   "EEGReference": "on-board floating reference",
   "EEGGround": "n/a",
@@ -16,5 +16,5 @@
   "MiscChannelCount": 0,
   "TriggerChannelCount": 0,
   "TaskDescription": "Recording for which the upstream data card gives no paradigm, trials or markers.",
-  "ManufacturersModelName": "Custom TI ADS1299-based 32-channel dry-electrode system"
+  "ManufacturersModelName": "ADS1299 (32-channel dry-electrode cap)"
 }
