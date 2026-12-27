@@ -1,10 +1,10 @@
 {
   "onset": {
-    "Description": "Start of the four-second task period after the cue, measured from the first recorded sample.",
+    "Description": "Start of the task period after the cue, measured from the first recorded sample.",
     "Units": "s"
   },
   "duration": {
-    "Description": "Zero indicates a point marker at the start of the four-second task period.",
+    "Description": "Zero denotes a point marker. The task interval runs from sample up to but excluding task_end_sample.",
     "Units": "s"
   },
   "sample": {
@@ -21,10 +21,16 @@
     "Description": "Condition at task onset. Movement conditions are kinesthetic imagery.",
     "Levels": {
       "hands": "Both hands imagery",
-      "rest": "Cued rest for four seconds, distinct from the rest interval at the end of each trial."
+      "rest": "Cued rest, distinct from the rest interval at the end of each trial."
     }
   },
   "interpolated_samples": {
     "Description": "Number of samples flagged as interpolated in the source NPZ gap array during the four seconds starting at task onset (1000 samples, including the onset sample). Zero means no flagged samples in this window."
+  },
+  "cue_sample": {
+    "Description": "Zero-based index of cue onset from trial_cue_onset in the source trial table at 250 Hz."
+  },
+  "task_end_sample": {
+    "Description": "Zero-based index of the first sample after the task period from trial_end in the source trial table at 250 Hz."
   }
 }

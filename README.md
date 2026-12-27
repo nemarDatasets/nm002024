@@ -10,7 +10,7 @@ Twu (2026), [cap32 — 32-channel dry-electrode motor imagery EEG](https://huggi
 
 Each session under `data/mi/` appears once in BrainVision format. The NPZ and FIF representations describe the same five recordings. The conversion retains the original 250 Hz sampling rate and on-board floating reference without additional filtering. The dataset card identifies the amplifier chip as the Texas Instruments ADS1299. The manufacturer fields refer to that component. The signals are in µV and the acquisition times in `scans.tsv` are `n/a`.
 
-The five off-head calibrator recordings are excluded. Native archives, FIF copies, source logs, software and reports remain upstream. The original NPZ files contain the sample-level interpolation flags, cue onsets and trial end times.
+The five off-head calibrator recordings are excluded. Native archives, FIF copies, source logs, software and reports remain upstream. The NPZ files for runs 03–05 contain the sample-level interpolation flags and trial tables.
 
 ## Recordings
 
@@ -28,13 +28,15 @@ Run numbers follow the order of the sessions in section 5 of the dataset card. E
 
 The protocol in section 3 of the dataset card specifies 1.5 seconds of fixation, a 1.5-second cue, a four-second task period and two seconds of rest. For movement cues the participant imagined the sensation of moving. The nine rest markers in run 04 label cued rest trials, distinct from the two-second rest at the end of every trial.
 
-The 124 markers comprise 15 left and 15 right trials in run 03, 10 hands and 9 rest trials in run 04, and 25 each of hands, feet and math in run 05. Each zero-duration marker indicates the start of a four-second task period. The `sample` column counts from zero in the BIDS tables, while BrainVision marker positions count from one.
+The 124 markers comprise 15 left and 15 right trials in run 03, 10 hands and 9 rest trials in run 04, and 25 each of hands, feet and math in run 05. Each zero-duration marker indicates task onset. The `sample` column counts from zero in the BIDS tables, while BrainVision marker positions count from one.
+
+The four seconds in the protocol are nominal. The event tables give the zero-based cue onset (`cue_sample`), task onset (`sample`) and first sample after the task (`task_end_sample`). These correspond to `trial_cue_onset`, `trial_onset` and `trial_end` in the source NPZ files. To recover the task duration in seconds, divide `task_end_sample - sample` by 250. The recorded durations range from 3.856 to 4.064 seconds in run 03 and from 3.840 to 4.136 seconds in run 04. All 75 tasks in run 05 last exactly four seconds.
 
 ## Interpolated samples in run 04
 
 The receiver filled three gaps by linear interpolation. The source NPZ `gap` array marks samples 18800–18828, 33440–33479 and 37640–37654 (zero-based, both endpoints included). These 84 samples are estimates.
 
-The run 04 events table counts flagged samples in the four seconds starting at each task onset. To exclude task periods containing interpolated data, select rows with `interpolated_samples` equal to zero. The ninth and seventeenth task periods contain 29 and 15 flagged samples, respectively. The other 40 fall between task periods. For longer epochs, check the full sample ranges above.
+The run 04 events table counts flagged samples in the four seconds starting at each task onset. To exclude task periods containing interpolated data, select rows with `interpolated_samples` equal to zero. The ninth and seventeenth task periods contain 29 and 15 flagged samples, respectively. The counts are the same when using the recorded task boundaries. The other 40 fall between task periods. For longer epochs, check the full sample ranges above.
 
 ## Known limitations reported upstream
 
@@ -42,7 +44,7 @@ The run 04 events table counts flagged samples in the four seconds starting at e
 - In run 03, a countdown digit changed during imagery. The author advises against using this run to evaluate motor imagery decoding.
 - The receiver stalled during run 04. Only 19 of 50 logged trials carry signal and only those are marked. The source reports 0.308 % frame loss for this run.
 - Run 03 and run 05 recordings have a small frame loss (0.108 % and 0.045 %).
-- F7 is an intermittent open circuit. FC1, O2 and OZ are also bad in run 02.
+- F7 is an intermittent open circuit and is marked bad in runs 02–05. FC1, O2 and OZ are also bad in run 02.
 - The single participant had no prior motor imagery training.
 - Channels can reach the amplifier full scale (±187500 µV).
 

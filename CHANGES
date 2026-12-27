@@ -1,3 +1,6 @@
+1.0.8	2026-12-27
+	- Added cue and task end sample indices for all 124 marked trials and documented the measured task durations in the README.
+
 1.0.7	2026-12-26
 	- Documented trial phases and condition counts in the README and clarified task onset and cued rest in the event dictionaries.
 	- Refreshed NeuralReport for all five recordings.
