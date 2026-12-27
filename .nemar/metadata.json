@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap sampled at 250 Hz. It contains five continuous recordings totalling about 19 minutes, including left/right hand imagery, hands versus rest, and hands/feet/serial-subtraction tasks, with trial onset markers. Known limitations such as interpolated samples, frame loss and bad channels are documented, and a quality-control derivative is included.",
-  "methods_description": "Recordings were acquired with a 32-channel dry-electrode cap using an ADS1299 amplifier, a 250 Hz sampling rate and an on-board floating reference. Each trial comprised 1.5 s fixation, a 1.5 s cue, a 4 s imagery task period and 2 s rest. Electrode positions follow the standard 10-20 template. Data were converted to BIDS in BrainVision format without additional filtering.",
+  "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap at 250 Hz. It contains five continuous recordings (about 19 minutes in total). Three of them include cued imagery tasks: left/right hand, hands versus rest, and hands/feet/serial subtraction. The dataset is in BIDS (BrainVision) format and includes event tables, interpolation flags for one run, documented limitations, and a quality-control derivative.",
+  "methods_description": "EEG was recorded from 32 dry electrodes with an ADS1299-based amplifier at 250 Hz, using an on-board floating reference and no additional filtering. Each trial had 1.5 s of fixation, a 1.5 s cue, a 4 s task period and 2 s of rest. Participants imagined movement sensations of the hands or feet, or performed serial subtraction by seven. Three gaps in run 04 were filled by linear interpolation and are flagged in the data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,7 +23,7 @@
       "term": "brain-computer interface"
     },
     {
-      "term": "single participant"
+      "term": "single subject"
     }
   ],
   "related_identifiers": [
@@ -55,5 +55,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "95fefa2021aca026e1c937a1f90b18ba6d2cbe8598b90b0783e23416a432a32a"
+  "source_hash": "89968ef9ac4625db9221998f9d3d07cbb43154633802eeea0d371400e78783cb"
 }
