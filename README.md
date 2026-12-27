@@ -64,3 +64,8 @@ There is exactly one participant, `sub-01`. Exact age, sex, handedness, weight, 
 ## Derivatives
 
 `derivatives/neuralreport/` contains a NeuralReport quality-control derivative for all five recordings. It reports 1 subject, 5/5 recordings loaded, 250.0 Hz, 32 channels per recording, and a passed light QC status. The derivative is metadata/timeline QC and does not replace the raw recordings.
+
+
+## Author Attribution
+
+The upstream Hugging Face dataset is published under handle `Twu31` (`https://huggingface.co/datasets/Twu31/cap32-mi-eeg`), whose linked GitHub profile (`https://github.com/twu3202`) identifies the author as **Tianyao Wu**.

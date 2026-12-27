@@ -3,7 +3,7 @@
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
   "Authors": [
-    "Twu"
+    "Tianyao Wu"
   ],
   "GeneratedBy": [
     {
@@ -24,6 +24,6 @@
     "https://github.com/twu3202/EEG_MI",
     "https://huggingface.co/datasets/Twu31/cap32-mi-eeg/blob/663cd808cd945f7646ad33cf165436b6c847b62e/README.md"
   ],
-  "Version": "1.0.8",
+  "Version": "1.0.9",
   "HowToAcknowledge": "Cite Twu (2026), cap32: 32-channel dry-electrode motor imagery EEG, https://huggingface.co/datasets/Twu31/cap32-mi-eeg (revision 663cd808cd945f7646ad33cf165436b6c847b62e). Please link to https://github.com/twu3202/EEG_MI as requested by the author."
 }

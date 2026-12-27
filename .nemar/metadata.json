@@ -1,13 +1,13 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
+  "title": "cap32 \u2014 32-channel dry-electrode motor imagery EEG",
   "description": "A single-participant motor imagery EEG dataset recorded with a 32-channel dry-electrode cap at 250 Hz. It contains five continuous recordings (about 19 minutes in total). Three of them include cued imagery tasks: left/right hand, hands versus rest, and hands/feet/serial subtraction. The dataset is in BIDS (BrainVision) format and includes event tables, interpolation flags for one run, documented limitations, and a quality-control derivative.",
   "methods_description": "EEG was recorded from 32 dry electrodes with an ADS1299-based amplifier at 250 Hz, using an on-board floating reference and no additional filtering. Each trial had 1.5 s of fixation, a 1.5 s cue, a 4 s task period and 2 s of rest. Participants imagined movement sensations of the hands or feet, or performed serial subtraction by seven. Three gaps in run 04 were filled by linear interpolation and are flagged in the data.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
-    "Twu": {}
+    "Tianyao Wu": {}
   },
   "keywords": [
     {
