@@ -57,6 +57,8 @@ The author was the sole participant and describes consent to share the recording
 > Recordings are from a single consenting adult subject (the author), released deliberately.
 > No clinical or identifying information is included.
 
+The only participant is the author, who states consent to share the recordings. The source names no ethics committee. No committee approval is claimed here, because this is a self-recording by the author.
+
 ## Participants
 
 There is exactly one participant, `sub-01`. Exact age, sex, handedness, weight, and height are unavailable in the session inventory and are recorded as `n/a`.
