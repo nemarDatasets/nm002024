@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm002024-blue)](https://doi.org/10.82901/nemar.nm002024)
+
 # cap32 — 32-channel dry-electrode motor imagery EEG
 
 This raw BIDS dataset contains all five continuous EEG recordings from one participant in the cap32 motor imagery study. The 32 dry electrodes were sampled at 250 Hz. The five runs contain 286,704 samples per channel, or 1,146.816 seconds (0.31856 hours). Durations count every sample, including the last one.
