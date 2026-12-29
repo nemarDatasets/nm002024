@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "cap32 — 32-channel dry-electrode motor imagery EEG",
-  "description": "Single-participant dataset of continuous 32-channel dry-electrode EEG recorded at 250 Hz during motor imagery tasks. It includes five runs (about 19 minutes in total) covering left/right hand imagery, hands versus rest, and hands/feet imagery versus serial subtraction. The data are converted to BIDS with trial event tables, interpolation flags, and documented upstream limitations such as frame loss and a bad channel.",
-  "methods_description": "EEG was acquired with a 32-channel dry-electrode cap using an ADS1299 amplifier at 250 Hz with an on-board floating reference. Each trial consisted of 1.5 s fixation, a 1.5 s cue, a nominal 4 s task period (imagined movement or serial subtraction by seven), and 2 s rest. Electrode positions are standard 10-20 template coordinates. Recordings were converted to BrainVision format in BIDS without additional filtering.",
+  "description": "Raw BIDS dataset of five continuous 32-channel dry-electrode EEG recordings from a single participant in the cap32 motor imagery study, sampled at 250 Hz. The runs include left/right hand motor imagery, hands versus rest, and a hands/feet/serial-subtraction task, with 124 task-onset markers in total. The README documents known limitations such as interpolated samples, frame loss and bad channels.",
+  "methods_description": "EEG was recorded with 32 dry electrodes using an ADS1299-based amplifier at 250 Hz with an on-board floating reference. Each trial comprised 1.5 s fixation, a 1.5 s cue, a nominal 4 s imagery task and 2 s rest. Recordings were converted to BrainVision format with MNE-BIDS without additional filtering.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,11 +21,6 @@
     },
     {
       "term": "brain-computer interface"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "single participant"
@@ -60,5 +55,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "a043aff97a3543b588b6d20ef1c351267f8d52cbca695ace6fc8b7b856e2b4d0"
+  "source_hash": "e035feb90fdf6310d34dc2a8e0b9ef40f0fc96409dea5cdd0d608cfb1612f3d0"
 }
